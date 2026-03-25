@@ -23,6 +23,14 @@ ECE-385-lab-reports-/
 - Store large figures or screenshots in an `assets/` folder
 - Add a short summary section for each lab as the archive grows
 
+## Skills Captured By This Repository
+
+Once populated, this repository should reflect:
+
+- technical writing for hardware and lab workflows
+- documenting experiments, implementation details, and results
+- communicating engineering decisions clearly to reviewers and teammates
+
 ## Status
 
 Current status: repository initialized, awaiting report content.
